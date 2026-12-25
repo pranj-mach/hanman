@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.db
+voice/
+*.wav
+*.m4a
+.env
